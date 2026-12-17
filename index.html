@@ -111,8 +111,8 @@
 <header>
   <div class="logo">ANTAMINA - MONITOR PM10</div>
   <div class="hdr-right">
-    <div>Corte: <span>16:00</span></div>
-    <div>Actualizado: <span>16/12/2026 16:59</span> (Perú)</div>
+    <div>Corte: <span>21:00</span></div>
+    <div>Actualizado: <span>16/12/2026 21:09</span> (Perú)</div>
     <div>Próx. ~1h</div>
   </div>
 </header>
@@ -142,7 +142,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_36118ff76106d75d3c38bd989b9d6ff5 {
+                #map_8019157e777c2fed9cc1c1b77202c63e {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -384,14 +384,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_36118ff76106d75d3c38bd989b9d6ff5" ></div>
+            <div class="folium-map" id="map_8019157e777c2fed9cc1c1b77202c63e" ></div>
         
 </body>
 <script>
     
     
-            var map_36118ff76106d75d3c38bd989b9d6ff5 = L.map(
-                "map_36118ff76106d75d3c38bd989b9d6ff5",
+            var map_8019157e777c2fed9cc1c1b77202c63e = L.map(
+                "map_8019157e777c2fed9cc1c1b77202c63e",
                 {
                     center: [-9.5448925, -77.068975],
                     crs: L.CRS.EPSG3857,
@@ -408,7 +408,7 @@
 
         
     
-            var tile_layer_92dda62b4adf667119e0c944a62d1a4d = L.tileLayer(
+            var tile_layer_1e4560bd72e2addafc95977fa4b4e236 = L.tileLayer(
                 "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -425,18 +425,18 @@
             );
         
     
-            tile_layer_92dda62b4adf667119e0c944a62d1a4d.addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+            tile_layer_1e4560bd72e2addafc95977fa4b4e236.addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-            var circle_c3cb31b77e2cae4c367bccbbd696fb4b = L.circle(
+            var circle_1196333d31582bfdbfc42e757f80c345 = L.circle(
                 [-9.55422, -77.07305],
-                {"bubblingMouseEvents": true, "color": "#f97316", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 0.22, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+                {"bubblingMouseEvents": true, "color": "#22c55e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#22c55e", "fillOpacity": 0.22, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 2}
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-            circle_c3cb31b77e2cae4c367bccbbd696fb4b.bindTooltip(
+            circle_1196333d31582bfdbfc42e757f80c345.bindTooltip(
                 `<div>
-                     Usupallares · 67.84 μg/m³ · 🟠 ALTO
+                     Usupallares · 17.14 μg/m³ · 🟢 BAJO
                  </div>`,
                 {
   "sticky": true,
@@ -444,32 +444,32 @@
             );
         
     
-            var circle_marker_b74aeba064f0061142d50d3f54a6ce0e = L.circleMarker(
+            var circle_marker_283fb6592ec428191f06bb772a3aac20 = L.circleMarker(
                 [-9.55422, -77.07305],
-                {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+                {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#22c55e", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-        var popup_1ef88236ed5df711bf14f480da957d65 = L.popup({
+        var popup_3317fbf68025b0840d99daeba15a8501 = L.popup({
   "maxWidth": 220,
 });
 
         
             
-                var html_17e08bdc4ad2ad15ea92bca9c93a64bc = $(`<div id="html_17e08bdc4ad2ad15ea92bca9c93a64bc" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Usupallares</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>67.84 μg/m³</b><br>                 Categoría: <b style='color:#f97316'>🟠 ALTO</b><br>                 Hora máx: <b>19:00</b><br>                 Buffer: <b>2 km</b>                 </div></div>`)[0];
-                popup_1ef88236ed5df711bf14f480da957d65.setContent(html_17e08bdc4ad2ad15ea92bca9c93a64bc);
+                var html_18e294bdf941681d837f16c0407e363c = $(`<div id="html_18e294bdf941681d837f16c0407e363c" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Usupallares</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>17.14 μg/m³</b><br>                 Categoría: <b style='color:#22c55e'>🟢 BAJO</b><br>                 Hora máx: <b>23:00</b><br>                 Buffer: <b>2 km</b>                 </div></div>`)[0];
+                popup_3317fbf68025b0840d99daeba15a8501.setContent(html_18e294bdf941681d837f16c0407e363c);
             
         
 
-        circle_marker_b74aeba064f0061142d50d3f54a6ce0e.bindPopup(popup_1ef88236ed5df711bf14f480da957d65)
+        circle_marker_283fb6592ec428191f06bb772a3aac20.bindPopup(popup_3317fbf68025b0840d99daeba15a8501)
         ;
 
         
     
     
-            circle_marker_b74aeba064f0061142d50d3f54a6ce0e.bindTooltip(
+            circle_marker_283fb6592ec428191f06bb772a3aac20.bindTooltip(
                 `<div>
-                     Usupallares · 67.84 μg/m³
+                     Usupallares · 17.14 μg/m³
                  </div>`,
                 {
   "sticky": true,
@@ -477,15 +477,15 @@
             );
         
     
-            var circle_e38e29ddde38e425c8bb6e381201678c = L.circle(
+            var circle_2fedfbd5671919e9779722a6745bb4af = L.circle(
                 [-9.56023, -77.05986],
                 {"bubblingMouseEvents": true, "color": "#f97316", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 0.22, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-            circle_e38e29ddde38e425c8bb6e381201678c.bindTooltip(
+            circle_2fedfbd5671919e9779722a6745bb4af.bindTooltip(
                 `<div>
-                     Dos Cruces · 53.20 μg/m³ · 🟠 ALTO
+                     Dos Cruces · 79.58 μg/m³ · 🟠 ALTO
                  </div>`,
                 {
   "sticky": true,
@@ -493,32 +493,32 @@
             );
         
     
-            var circle_marker_01b174ca2be408189dc31a2c72279da0 = L.circleMarker(
+            var circle_marker_56dc6b057ccd8c81a0d58f2d972a3818 = L.circleMarker(
                 [-9.56023, -77.05986],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-        var popup_73d3b41b6b8c7898e4af865b26992495 = L.popup({
+        var popup_e533e998cca04c19bd94bd4ae8db2d9a = L.popup({
   "maxWidth": 220,
 });
 
         
             
-                var html_d39f858a74f85688bd3724f2488b7090 = $(`<div id="html_d39f858a74f85688bd3724f2488b7090" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Dos Cruces</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>53.20 μg/m³</b><br>                 Categoría: <b style='color:#f97316'>🟠 ALTO</b><br>                 Hora máx: <b>19:00</b><br>                 Buffer: <b>2 km</b>                 </div></div>`)[0];
-                popup_73d3b41b6b8c7898e4af865b26992495.setContent(html_d39f858a74f85688bd3724f2488b7090);
+                var html_fa12c18a37fd2ba83c966d57b4b72e89 = $(`<div id="html_fa12c18a37fd2ba83c966d57b4b72e89" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Dos Cruces</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>79.58 μg/m³</b><br>                 Categoría: <b style='color:#f97316'>🟠 ALTO</b><br>                 Hora máx: <b>22:00</b><br>                 Buffer: <b>2 km</b>                 </div></div>`)[0];
+                popup_e533e998cca04c19bd94bd4ae8db2d9a.setContent(html_fa12c18a37fd2ba83c966d57b4b72e89);
             
         
 
-        circle_marker_01b174ca2be408189dc31a2c72279da0.bindPopup(popup_73d3b41b6b8c7898e4af865b26992495)
+        circle_marker_56dc6b057ccd8c81a0d58f2d972a3818.bindPopup(popup_e533e998cca04c19bd94bd4ae8db2d9a)
         ;
 
         
     
     
-            circle_marker_01b174ca2be408189dc31a2c72279da0.bindTooltip(
+            circle_marker_56dc6b057ccd8c81a0d58f2d972a3818.bindTooltip(
                 `<div>
-                     Dos Cruces · 53.20 μg/m³
+                     Dos Cruces · 79.58 μg/m³
                  </div>`,
                 {
   "sticky": true,
@@ -526,15 +526,15 @@
             );
         
     
-            var circle_235e16569d8b638618438c932bb7399c = L.circle(
+            var circle_9e7f5bf09afa5f67c47fd9d5d549c5fe = L.circle(
                 [-9.55501, -77.08584],
-                {"bubblingMouseEvents": true, "color": "#eab308", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#eab308", "fillOpacity": 0.22, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+                {"bubblingMouseEvents": true, "color": "#f97316", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 0.22, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 2}
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-            circle_235e16569d8b638618438c932bb7399c.bindTooltip(
+            circle_9e7f5bf09afa5f67c47fd9d5d549c5fe.bindTooltip(
                 `<div>
-                     Quebrada · 43.71 μg/m³ · 🟡 MODERADO
+                     Quebrada · 75.99 μg/m³ · 🟠 ALTO
                  </div>`,
                 {
   "sticky": true,
@@ -542,32 +542,32 @@
             );
         
     
-            var circle_marker_1728acca03a0aad45ae4a975ed8fe7ab = L.circleMarker(
+            var circle_marker_4f37ecae591ca361b5cd591b3ae918e7 = L.circleMarker(
                 [-9.55501, -77.08584],
-                {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#eab308", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+                {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-        var popup_98c33f463fdd0ef986ed9d88cf88c7b1 = L.popup({
+        var popup_f1b9cd7ecfc36405e5229699bf96c311 = L.popup({
   "maxWidth": 220,
 });
 
         
             
-                var html_74cb00d8b0b35a5b81eb135567cb7814 = $(`<div id="html_74cb00d8b0b35a5b81eb135567cb7814" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Quebrada</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>43.71 μg/m³</b><br>                 Categoría: <b style='color:#eab308'>🟡 MODERADO</b><br>                 Hora máx: <b>20:00</b><br>                 Buffer: <b>1 km</b>                 </div></div>`)[0];
-                popup_98c33f463fdd0ef986ed9d88cf88c7b1.setContent(html_74cb00d8b0b35a5b81eb135567cb7814);
+                var html_9659bf38075e9ba70490ea5fc5253aef = $(`<div id="html_9659bf38075e9ba70490ea5fc5253aef" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Quebrada</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>75.99 μg/m³</b><br>                 Categoría: <b style='color:#f97316'>🟠 ALTO</b><br>                 Hora máx: <b>22:00</b><br>                 Buffer: <b>1 km</b>                 </div></div>`)[0];
+                popup_f1b9cd7ecfc36405e5229699bf96c311.setContent(html_9659bf38075e9ba70490ea5fc5253aef);
             
         
 
-        circle_marker_1728acca03a0aad45ae4a975ed8fe7ab.bindPopup(popup_98c33f463fdd0ef986ed9d88cf88c7b1)
+        circle_marker_4f37ecae591ca361b5cd591b3ae918e7.bindPopup(popup_f1b9cd7ecfc36405e5229699bf96c311)
         ;
 
         
     
     
-            circle_marker_1728acca03a0aad45ae4a975ed8fe7ab.bindTooltip(
+            circle_marker_4f37ecae591ca361b5cd591b3ae918e7.bindTooltip(
                 `<div>
-                     Quebrada · 43.71 μg/m³
+                     Quebrada · 75.99 μg/m³
                  </div>`,
                 {
   "sticky": true,
@@ -575,15 +575,15 @@
             );
         
     
-            var circle_058e3b8b47505f9127f735948cd6a97f = L.circle(
+            var circle_321c46f9c3b0e2d283db3d1e9ef958b1 = L.circle(
                 [-9.51011, -77.05715],
                 {"bubblingMouseEvents": true, "color": "#f97316", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 0.22, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-            circle_058e3b8b47505f9127f735948cd6a97f.bindTooltip(
+            circle_321c46f9c3b0e2d283db3d1e9ef958b1.bindTooltip(
                 `<div>
-                     Tucush · 51.90 μg/m³ · 🟠 ALTO
+                     Tucush · 58.15 μg/m³ · 🟠 ALTO
                  </div>`,
                 {
   "sticky": true,
@@ -591,32 +591,32 @@
             );
         
     
-            var circle_marker_72faef38edd5b958a0d5504b2865c162 = L.circleMarker(
+            var circle_marker_0a44fcb9424e76f5d9e995794458fa53 = L.circleMarker(
                 [-9.51011, -77.05715],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f97316", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
-            ).addTo(map_36118ff76106d75d3c38bd989b9d6ff5);
+            ).addTo(map_8019157e777c2fed9cc1c1b77202c63e);
         
     
-        var popup_dd0abf1b58bc65af73e582870c5cec97 = L.popup({
+        var popup_e5b69b695dcacaebbbb43ee3a7b3b38a = L.popup({
   "maxWidth": 220,
 });
 
         
             
-                var html_a5b2b1ba6bb5357ad7c62cbc4dfe6b26 = $(`<div id="html_a5b2b1ba6bb5357ad7c62cbc4dfe6b26" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Tucush</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>51.90 μg/m³</b><br>                 Categoría: <b style='color:#f97316'>🟠 ALTO</b><br>                 Hora máx: <b>23:00</b><br>                 Buffer: <b>2 km</b>                 </div></div>`)[0];
-                popup_dd0abf1b58bc65af73e582870c5cec97.setContent(html_a5b2b1ba6bb5357ad7c62cbc4dfe6b26);
+                var html_bb1148db657076ffc4656ad0b762753b = $(`<div id="html_bb1148db657076ffc4656ad0b762753b" style="width: 100.0%; height: 100.0%;">                 <div style='font-family:monospace;min-width:190px;padding:4px'>                 <b>📍 Tucush</b>                 <hr style='margin:4px 0'>                 PM10 Máx: <b>58.15 μg/m³</b><br>                 Categoría: <b style='color:#f97316'>🟠 ALTO</b><br>                 Hora máx: <b>23:00</b><br>                 Buffer: <b>2 km</b>                 </div></div>`)[0];
+                popup_e5b69b695dcacaebbbb43ee3a7b3b38a.setContent(html_bb1148db657076ffc4656ad0b762753b);
             
         
 
-        circle_marker_72faef38edd5b958a0d5504b2865c162.bindPopup(popup_dd0abf1b58bc65af73e582870c5cec97)
+        circle_marker_0a44fcb9424e76f5d9e995794458fa53.bindPopup(popup_e5b69b695dcacaebbbb43ee3a7b3b38a)
         ;
 
         
     
     
-            circle_marker_72faef38edd5b958a0d5504b2865c162.bindTooltip(
+            circle_marker_0a44fcb9424e76f5d9e995794458fa53.bindTooltip(
                 `<div>
-                     Tucush · 51.90 μg/m³
+                     Tucush · 58.15 μg/m³
                  </div>`,
                 {
   "sticky": true,
@@ -645,8 +645,8 @@
 </div>
 
 <script>
-const CHART_DATA = [{"nombre": "Usupallares", "color": "#f97316", "obs": [{"x": "00:00", "y": 35.5112}, {"x": "01:00", "y": 34.9886}, {"x": "02:00", "y": 32.8863}, {"x": "03:00", "y": 39.3661}, {"x": "04:00", "y": 49.6387}, {"x": "05:00", "y": 35.7557}, {"x": "06:00", "y": 31.4489}, {"x": "07:00", "y": 29.5548}, {"x": "08:00", "y": 22.3203}, {"x": "09:00", "y": 22.1825}, {"x": "10:00", "y": 24.4324}, {"x": "11:00", "y": 18.8597}, {"x": "12:00", "y": 24.9215}, {"x": "13:00", "y": 30.6491}, {"x": "14:00", "y": 50.0562}, {"x": "15:00", "y": 39.7322}, {"x": "16:00", "y": 44.181}], "pron": [{"x": "16:00", "y": 44.181}, {"x": "17:00", "y": 54.1907}, {"x": "18:00", "y": 48.5642}, {"x": "19:00", "y": 67.8441}, {"x": "20:00", "y": 67.1117}, {"x": "21:00", "y": 52.5779}, {"x": "22:00", "y": 38.633}, {"x": "23:00", "y": 34.2706}], "max_val": 67.8441, "max_time": "19:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}, {"nombre": "Dos Cruces", "color": "#f97316", "obs": [{"x": "00:00", "y": 60.0653}, {"x": "01:00", "y": 68.2317}, {"x": "02:00", "y": 83.8535}, {"x": "03:00", "y": 54.6206}, {"x": "04:00", "y": 68.3943}, {"x": "05:00", "y": 46.0326}, {"x": "06:00", "y": 60.6711}, {"x": "07:00", "y": 54.6779}, {"x": "08:00", "y": 55.2689}, {"x": "09:00", "y": 38.4054}, {"x": "10:00", "y": 52.8896}, {"x": "11:00", "y": 37.644}, {"x": "12:00", "y": 35.7506}, {"x": "13:00", "y": 43.7019}, {"x": "14:00", "y": 39.2364}, {"x": "15:00", "y": 26.8755}, {"x": "16:00", "y": 20.3118}], "pron": [{"x": "16:00", "y": 20.3118}, {"x": "17:00", "y": 32.1613}, {"x": "18:00", "y": 32.8232}, {"x": "19:00", "y": 53.197}, {"x": "20:00", "y": 45.2953}, {"x": "21:00", "y": 47.5162}, {"x": "22:00", "y": 24.9512}, {"x": "23:00", "y": 28.9487}], "max_val": 53.197, "max_time": "19:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}, {"nombre": "Quebrada", "color": "#eab308", "obs": [{"x": "00:00", "y": 26.1203}, {"x": "01:00", "y": 33.3983}, {"x": "02:00", "y": 38.5098}, {"x": "03:00", "y": 69.4968}, {"x": "04:00", "y": 67.9543}, {"x": "05:00", "y": 42.2195}, {"x": "06:00", "y": 29.2462}, {"x": "07:00", "y": 33.8216}, {"x": "08:00", "y": 38.4334}, {"x": "09:00", "y": 30.449}, {"x": "10:00", "y": 41.74}, {"x": "11:00", "y": 29.0042}, {"x": "12:00", "y": 38.226}, {"x": "13:00", "y": 38.6737}, {"x": "14:00", "y": 24.6293}, {"x": "15:00", "y": 31.6876}, {"x": "16:00", "y": 31.7981}], "pron": [{"x": "16:00", "y": 31.7981}, {"x": "17:00", "y": 29.466}, {"x": "18:00", "y": 31.9753}, {"x": "19:00", "y": 41.203}, {"x": "20:00", "y": 43.7114}, {"x": "21:00", "y": 20.904}, {"x": "22:00", "y": 22.0932}, {"x": "23:00", "y": 18.1897}], "max_val": 43.7114, "max_time": "20:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}, {"nombre": "Tucush", "color": "#f97316", "obs": [{"x": "00:00", "y": 19.0575}, {"x": "01:00", "y": 28.8091}, {"x": "02:00", "y": 33.6785}, {"x": "03:00", "y": 35.6816}, {"x": "04:00", "y": 54.8724}, {"x": "05:00", "y": 86.0077}, {"x": "06:00", "y": 130.2141}, {"x": "07:00", "y": 102.2421}, {"x": "08:00", "y": 80.0365}, {"x": "09:00", "y": 80.6451}, {"x": "10:00", "y": 66.0429}, {"x": "11:00", "y": 58.1395}, {"x": "12:00", "y": 69.3514}, {"x": "13:00", "y": 49.2253}, {"x": "14:00", "y": 43.5929}, {"x": "15:00", "y": 45.1184}, {"x": "16:00", "y": 43.2048}], "pron": [{"x": "16:00", "y": 43.2048}, {"x": "17:00", "y": 41.6675}, {"x": "18:00", "y": 47.118}, {"x": "19:00", "y": 49.0196}, {"x": "20:00", "y": 41.2222}, {"x": "21:00", "y": 29.2649}, {"x": "22:00", "y": 47.1104}, {"x": "23:00", "y": 51.9043}], "max_val": 51.9043, "max_time": "23:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}];
-const HORA_CORTE = "16:00";
+const CHART_DATA = [{"nombre": "Usupallares", "color": "#22c55e", "obs": [{"x": "00:00", "y": 46.3594}, {"x": "01:00", "y": 26.9558}, {"x": "02:00", "y": 16.1164}, {"x": "03:00", "y": 27.1147}, {"x": "04:00", "y": 16.6492}, {"x": "05:00", "y": 18.5904}, {"x": "06:00", "y": 14.8567}, {"x": "07:00", "y": 26.3415}, {"x": "08:00", "y": 27.6481}, {"x": "09:00", "y": 16.3031}, {"x": "10:00", "y": 12.0163}, {"x": "11:00", "y": 8.9746}, {"x": "12:00", "y": 13.3543}, {"x": "13:00", "y": 15.879}, {"x": "14:00", "y": 15.7879}, {"x": "15:00", "y": 22.9437}, {"x": "16:00", "y": 34.2529}, {"x": "17:00", "y": 52.4066}, {"x": "18:00", "y": 42.2503}, {"x": "19:00", "y": 46.6953}, {"x": "20:00", "y": 31.81}, {"x": "21:00", "y": 19.8587}], "pron": [{"x": "21:00", "y": 19.8587}, {"x": "22:00", "y": 13.1819}, {"x": "23:00", "y": 17.1357}], "max_val": 17.1357, "max_time": "23:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}, {"nombre": "Dos Cruces", "color": "#f97316", "obs": [{"x": "00:00", "y": 22.7741}, {"x": "01:00", "y": 30.6459}, {"x": "02:00", "y": 36.6596}, {"x": "03:00", "y": 41.3314}, {"x": "04:00", "y": 31.5468}, {"x": "05:00", "y": 49.5129}, {"x": "06:00", "y": 65.6337}, {"x": "07:00", "y": 71.5576}, {"x": "08:00", "y": 65.8641}, {"x": "09:00", "y": 28.8044}, {"x": "10:00", "y": 44.0598}, {"x": "11:00", "y": 40.1786}, {"x": "12:00", "y": 38.4742}, {"x": "13:00", "y": 46.6124}, {"x": "14:00", "y": 57.2828}, {"x": "15:00", "y": 57.4561}, {"x": "16:00", "y": 67.9332}, {"x": "17:00", "y": 68.5162}, {"x": "18:00", "y": 63.2602}, {"x": "19:00", "y": 51.7121}, {"x": "20:00", "y": 34.1404}, {"x": "21:00", "y": 47.5205}], "pron": [{"x": "21:00", "y": 47.5205}, {"x": "22:00", "y": 79.583}, {"x": "23:00", "y": 59.6342}], "max_val": 79.583, "max_time": "22:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}, {"nombre": "Quebrada", "color": "#f97316", "obs": [{"x": "00:00", "y": 43.966}, {"x": "01:00", "y": 37.3674}, {"x": "02:00", "y": 36.1396}, {"x": "03:00", "y": 33.9149}, {"x": "04:00", "y": 38.1349}, {"x": "05:00", "y": 37.2438}, {"x": "06:00", "y": 41.5764}, {"x": "07:00", "y": 30.0394}, {"x": "08:00", "y": 17.631}, {"x": "09:00", "y": 19.8679}, {"x": "10:00", "y": 21.4145}, {"x": "11:00", "y": 24.2758}, {"x": "12:00", "y": 22.1544}, {"x": "13:00", "y": 22.3406}, {"x": "14:00", "y": 26.5861}, {"x": "15:00", "y": 37.4429}, {"x": "16:00", "y": 32.6284}, {"x": "17:00", "y": 44.8962}, {"x": "18:00", "y": 37.966}, {"x": "19:00", "y": 41.7075}, {"x": "20:00", "y": 58.6657}, {"x": "21:00", "y": 67.5987}], "pron": [{"x": "21:00", "y": 67.5987}, {"x": "22:00", "y": 75.9934}, {"x": "23:00", "y": 68.49}], "max_val": 75.9934, "max_time": "22:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}, {"nombre": "Tucush", "color": "#f97316", "obs": [{"x": "00:00", "y": 46.9257}, {"x": "01:00", "y": 61.0413}, {"x": "02:00", "y": 47.1731}, {"x": "03:00", "y": 45.2191}, {"x": "04:00", "y": 48.5283}, {"x": "05:00", "y": 44.9485}, {"x": "06:00", "y": 38.8882}, {"x": "07:00", "y": 54.3017}, {"x": "08:00", "y": 62.5406}, {"x": "09:00", "y": 80.0694}, {"x": "10:00", "y": 55.6706}, {"x": "11:00", "y": 49.6199}, {"x": "12:00", "y": 56.2132}, {"x": "13:00", "y": 38.7998}, {"x": "14:00", "y": 26.8699}, {"x": "15:00", "y": 24.1213}, {"x": "16:00", "y": 32.1154}, {"x": "17:00", "y": 38.7773}, {"x": "18:00", "y": 40.2925}, {"x": "19:00", "y": 31.0644}, {"x": "20:00", "y": 31.5437}, {"x": "21:00", "y": 26.6217}], "pron": [{"x": "21:00", "y": 26.6217}, {"x": "22:00", "y": 31.6994}, {"x": "23:00", "y": 58.1521}], "max_val": 58.1521, "max_time": "23:00", "eje_x": ["00:00", "01:00", "02:00", "03:00", "04:00", "05:00", "06:00", "07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00"]}];
+const HORA_CORTE = "21:00";
 const EJE_X_FIJO = CHART_DATA[0].eje_x;
 
 const LAYOUT_BASE = {
